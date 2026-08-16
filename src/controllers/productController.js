@@ -69,3 +69,15 @@ const deleteProduct = async (req,res) => {
 }
 
 export {createProduct,getAllProducts,getProductById,updateProduct,deleteProduct};
+
+
+
+
+const testFunction = () => {
+    console.log("this is a test function");
+}
+
+
+
+
+testFunction();
